@@ -1,0 +1,26 @@
+<mvc:View
+    controllerName="com.ojthuelm.controller.View"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+
+    <Page title="Test View">
+        <content>
+            <VBox
+                justifyContent="Center"
+                alignItems="Center"
+                class="sapUiSmallMargin">
+
+                <Title text="Hello SAPUI5" />
+
+                <Text text="This is a test View.xml" />
+
+                <Button
+                    text="Click Me"
+                    type="Emphasized"
+                    press=".onPress" />
+
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
